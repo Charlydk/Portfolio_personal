@@ -6,7 +6,7 @@ const experiences = [
     period: "2026 – Actualidad",
     role: "Fundador y Desarrollador Web",
     company: "FX Estudio",
-    description: "Productos propios en producción: plataforma de invitaciones digitales y menú digital con QR para bares. Sitios y tiendas online para clientes como FM País 101.1, FM Okey, C&L Indumentaria y Ximena Accesorios. Gestión de cada proyecto de punta a punta: relevamiento con el cliente, desarrollo, despliegue y soporte."
+    description: "Productos propios en producción: plataforma de invitaciones digitales y menú digital con QR para bares. Sitios, tiendas y sistemas de turnos online para clientes como AngeleS Estética, FM País 101.1, FM Okey, C&L Indumentaria y Ximena Accesorios. Gestión de cada proyecto de punta a punta: relevamiento con el cliente, desarrollo, despliegue y soporte."
   },
   {
     period: "2021 – Actualidad",

@@ -102,6 +102,33 @@ const projects = [
   },
   {
     id: 4,
+    title: "AngeleS Estética — Turnos Online",
+    description: "Sitio y sistema propio de turnos online para un centro de estética y podología: reserva paso a paso con seña por transferencia, gift cards y un panel para gestionar la agenda.",
+    modalContent: {
+      title: "AngeleS Estética Integral — Sistema de Turnos Online",
+      text: [
+        "➡️ <strong>Concepto:</strong> Sitio público y sistema de reservas propio para AngeleS Estética Integral (San Miguel de Tucumán), sin depender de una plataforma de turnos de terceros. El cliente elige tratamiento, día y horario, y reserva con una seña por transferencia bancaria: el turno queda retenido hasta que se confirma el pago. Incluye gift cards con código canjeable al reservar.",
+        "🛠️ <strong>Estado:</strong> En producción con dominio propio, desarrollado por FX Estudio. El centro gestiona agenda, servicios, categorías, turnos cargados a mano, jornadas especiales y cierres de medio día desde un panel con inicio de sesión.",
+        "🤓 <strong>Stack técnico:</strong> Next.js 16 (App Router) + React 19 + Tailwind CSS 4 + Supabase (autenticación y PostgreSQL). Disponibilidad de horarios, vencimiento de reservas y estados de pago desarrollados con TDD, con las migraciones de base de datos testeadas sobre PGlite. Desplegado en Vercel."
+      ]
+    },
+    imageUrl: `${import.meta.env.BASE_URL}images/angeles-estetica.jpg`,
+    gallery: [
+      {
+        src: `${import.meta.env.BASE_URL}images/angeles-estetica.jpg`,
+        caption: "Inicio del sitio: servicios, ubicación, horarios y acceso directo a la reserva."
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/angeles-estetica-turno.jpg`,
+        caption: "Reserva en tres pasos: tratamiento, día y horario, y datos del cliente, con canje de gift card."
+      }
+    ],
+    projectUrl: "https://angelesestetica.com.ar/",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vitest", "Vercel"],
+    badge: "En producción ✓"
+  },
+  {
+    id: 5,
     title: "FX Estudio — Sitios Web para Pymes",
     description: "Línea de sitios web para comercios y pymes: tiendas online con panel de administración para clientes reales, además del sitio comercial de la propia línea.",
     modalContent: {
@@ -128,7 +155,7 @@ const projects = [
     badge: "En producción ✓"
   },
   {
-    id: 5,
+    id: 6,
     title: "FM País 101.1 — Sitio Web",
     description: "Nuevo sitio web para la radio FM País 101.1 (Aguilares, Tucumán), con reproductor de streaming en vivo, grilla de programación y panel para que la radio gestione su contenido.",
     modalContent: {
@@ -145,76 +172,36 @@ const projects = [
     badge: "En producción ✓"
   },
   {
-    id: 6,
-    title: "Portal FM Okey",
-    description: "Sitio institucional para La 101.9 Radio Okey con reproductor de streaming en vivo, programas, plataformas y contacto.",
-    modalContent: {
-      title: "Portal Web FM Okey",
-      text: [
-        "➡️ <strong>Concepto:</strong> Sitio web institucional para La 101.9 Radio Okey: sección en vivo con reproductor de streaming, programas, plataformas donde escuchar la radio y contacto.",
-        "🛠️ <strong>Estado:</strong> Cliente real. Demo funcional publicada en Netlify.",
-        "🤓 <strong>Stack técnico:</strong> Sitio estático con HTML, Tailwind CSS y JavaScript. El stream de audio (HTTP) se sirve mediante un proxy de Netlify para evitar el bloqueo por contenido mixto en HTTPS."
-      ]
-    },
-    // TODO: reemplazar con screenshot real
-    imageUrl: `${import.meta.env.BASE_URL}images/fm-okey.png`,
-    projectUrl: "https://fmokey.netlify.app/",
-    repoUrl: "https://github.com/Charlydk/fmokey",
-    technologies: ["HTML5", "Tailwind CSS", "JavaScript", "Netlify"],
-    badge: "Demo disponible"
-  },
-  {
     id: 7,
-    title: "Recreo Digital — Videojuegos para el Aula",
-    description: "Catálogo filtrable de videojuegos educativos para docentes de secundaria, con fichas de cada juego y propuestas para integrarlos en una clase real.",
+    title: "EdTech — Proyectos de la Licenciatura",
+    description: "Tres plataformas educativas de la Licenciatura en Tecnologías Educativas (UTN FRT): un juego de palabras en tiempo real con IA, una app de comprensión lectora y un catálogo de videojuegos para el aula.",
     modalContent: {
-      title: "Recreo Digital — Catálogo de Videojuegos Educativos",
+      title: "EdTech — Licenciatura en Tecnologías Educativas (UTN FRT)",
       text: [
-        "➡️ <strong>Concepto:</strong> Plataforma para docentes de secundaria que quieren usar videojuegos en clase y no saben cuál elegir. Permite filtrar por materia y año, y cada juego tiene una ficha con capturas y una propuesta para usarlo en clase.",
-        "🛠️ <strong>Estado:</strong> Publicado. Nació como trabajo de la Licenciatura en Tecnologías Educativas (UTN FRT) y se diseñó para seguir creciendo más allá de la materia, con una próxima etapa pensada como comunidad de docentes.",
-        "🤓 <strong>Stack técnico:</strong> React + TypeScript con Vite. Desplegado en Vercel."
-      ]
-    },
-    imageUrl: `${import.meta.env.BASE_URL}images/recreo-digital.jpg`,
-    projectUrl: "https://recreo-digital.vercel.app/",
-    technologies: ["React", "TypeScript", "Vite", "Vercel"],
-    badge: "Demo disponible"
-  },
-  {
-    id: 8,
-    title: "Ayuda a Diego — Adivina la Palabra",
-    description: "Plataforma educativa de adivinanza de palabras con salas de docente, modo clase en vivo y pistas generadas con IA. Proyecto final de la materia Tecnologías Educativas.",
-    modalContent: {
-      title: "Ayuda a Diego — Aprendiendo con IA",
-      text: [
-        "➡️ <strong>Concepto:</strong> Juego educativo de adivinanza de palabras para primaria y adultos mayores. El docente crea salas con su propio vocabulario y comparte un código de 6 caracteres para modo tarea o clase en vivo proyectada.",
-        "🛠️ <strong>Desafío técnico:</strong> Comunicación en tiempo real vía SignalR con manejo de sesiones concurrentes por sala, y pistas/definiciones generadas dinámicamente con IA (Groq) que degradan sin romper el juego si la API no responde.",
-        "🤓 <strong>Stack técnico:</strong> Backend en ASP.NET Core (C#) con SignalR. Frontend en React 19 + TypeScript con Framer Motion. Persistencia en Supabase (PostgreSQL) con autenticación JWT."
+        "🎓 <strong>Contexto:</strong> Proyectos de la Licenciatura en Tecnologías Educativas (UTN FRT). Cada uno parte de un problema real del aula y está pensado para seguir creciendo después de la materia.",
+        "🎮 <strong>Ayuda a Diego — Adivina la Palabra:</strong> juego de adivinanza de palabras para primaria y adultos mayores. El docente crea salas con su propio vocabulario y las comparte con un código de 6 caracteres, en modo tarea o clase en vivo proyectada. Tiempo real con SignalR y pistas generadas con IA (Groq) que degradan sin romper el juego si la API no responde. ASP.NET Core (C#) + React 19 + TypeScript + Supabase. <a href=\"https://ayuda-a-diego-frontend.onrender.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Ver demo</a> · <a href=\"https://github.com/Charlydk/Adivina_Palabra\" target=\"_blank\" rel=\"noopener noreferrer\">Ver repositorio</a>",
+        "📖 <strong>Más allá de las palabras:</strong> aplicación para diagnosticar y fortalecer la comprensión lectora en 1.° año de secundaria (proyecto final de Metodología de la Investigación). Los estudiantes entran con un código, hacen una prueba de ingreso y practican con lecturas cuyo nivel sube y baja según su desempeño; si se corta internet, las respuestas se guardan y se envían solas al volver. La escuela arma cursos, asigna lecturas, corrige con rúbrica y recibe avisos de quién necesita apoyo. FastAPI + SQLAlchemy/Alembic + PostgreSQL, con frontend en React + Vite. En desarrollo, todavía sin demo pública.",
+        "🕹️ <strong>Recreo Digital:</strong> catálogo de videojuegos educativos para docentes de secundaria, con filtros por materia y año, una ficha por juego con capturas y una propuesta para usarlo en clase, y una sección de comunidad para docentes. React + TypeScript con Vite y Supabase, desplegado en Vercel. <a href=\"https://recreo-digital.vercel.app/\" target=\"_blank\" rel=\"noopener noreferrer\">Ver demo</a>"
       ]
     },
     imageUrl: `${import.meta.env.BASE_URL}images/adivina-palabra.webp`,
-    projectUrl: "https://ayuda-a-diego-frontend.onrender.com/",
-    repoUrl: "https://github.com/Charlydk/Adivina_Palabra",
-    technologies: ["C#", "ASP.NET Core", "SignalR", "React", "TypeScript", "Supabase", "Groq AI"],
-    badge: "En producción ✓"
-  },
-  {
-    id: 9,
-    title: "Ahorcadito Multijugador",
-    description: "Juego web multijugador en tiempo real con reconexión resiliente y arquitectura fullstack completa.",
-    modalContent: {
-      title: "Ahorcadito Multijugador — Tiempo Real",
-      text: [
-        "➡️ <strong>Concepto:</strong> Juego web multijugador en tiempo real. Múltiples jugadores conectados simultáneamente con manejo robusto de reconexiones y estado compartido.",
-        "🛠️ <strong>Desafío técnico:</strong> Implementación de WebSockets con SignalR para comunicación bidireccional en tiempo real. Reconexión resiliente ante caída de conexión.",
-        "🤓 <strong>Stack técnico:</strong> Backend en ASP.NET Core (C#) con SignalR. Frontend dinámico con JavaScript. PostgreSQL para persistencia. Docker para despliegue en Google Cloud."
-      ]
-    },
-    imageUrl: `${import.meta.env.BASE_URL}images/hangman-game.png`,
-    projectUrl: "https://charlydk.github.io/ahorcado-game/frontend/",
-    repoUrl: "https://github.com/Charlydk/ahorcado-game",
-    technologies: ["C#", "ASP.NET Core", "SignalR", "JavaScript", "Docker", "Google Cloud", "PostgreSQL"],
-    badge: "Demo disponible"
+    gallery: [
+      {
+        src: `${import.meta.env.BASE_URL}images/adivina-palabra.webp`,
+        caption: "Ayuda a Diego: juego de palabras con salas de docente, modo clase en vivo y pistas con IA."
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/mas-alla-palabras.jpg`,
+        caption: "Más allá de las palabras: ingreso para estudiantes con código y panel para la escuela."
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/recreo-digital.jpg`,
+        caption: "Recreo Digital: catálogo de videojuegos educativos filtrable por materia y año."
+      }
+    ],
+    technologies: ["C#", "ASP.NET Core", "SignalR", "Python", "FastAPI", "React", "TypeScript", "Supabase", "Groq AI"],
+    badge: "3 proyectos · UTN FRT",
+    group: true
   }
 ];
 

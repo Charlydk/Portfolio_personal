@@ -4,7 +4,7 @@ import React from 'react';
 import { Card, Button, Modal, Badge, Ratio, Carousel } from 'react-bootstrap';
 
 function ProjectCard({ project, onShowModal }) {
-  const { title, description, imageUrl, projectUrl, repoUrl, modalContent, technologies, badge } = project;
+  const { title, description, imageUrl, projectUrl, repoUrl, modalContent, technologies, badge, group } = project;
 
   const badgeBg = badge?.includes('producción') ? 'success'
     : badge?.includes('desarrollo') ? 'warning'
@@ -42,7 +42,7 @@ function ProjectCard({ project, onShowModal }) {
           {/* Botón "Más Detalles": Siempre visible si hay contenido. */}
           {modalContent && (
             <Button variant="outline-primary" className="w-100 mb-2" onClick={onShowModal}>
-              Más Detalles
+              {group ? 'Ver cada proyecto' : 'Más Detalles'}
             </Button>
           )}
 
@@ -53,12 +53,13 @@ function ProjectCard({ project, onShowModal }) {
             </Button>
           )}
 
-          {/* Sin repoUrl = repositorio privado (proyecto de cliente o de negocio). */}
+          {/* Sin repoUrl = repositorio privado (proyecto de cliente o de negocio).
+              A group card links each project from its modal, so it shows no note. */}
           {repoUrl ? (
             <Button variant="outline-secondary" href={repoUrl} target="_blank" rel="noopener noreferrer" className="w-100">
               Ver Repositorio
             </Button>
-          ) : (
+          ) : !group && (
             <p className="private-repo-note mb-0">Código privado</p>
           )}
         </div>

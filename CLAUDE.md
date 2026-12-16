@@ -35,10 +35,11 @@ NavbarComponent → HeroSection → AboutMe → ExperienciaComponent → Project
 
 UI copy is in Spanish. All content is hardcoded in source files, with no CMS or MDX:
 
-- **Projects** (`src/data/projectsData.js`): fields `id`, `title`, `description`, `imageUrl`, `technologies`, plus the optional `modalContent` (`{ title, text[] }`), `videoUrl`, `projectUrl`, `repoUrl`, and `badge`.
+- **Projects** (`src/data/projectsData.js`): fields `id`, `title`, `description`, `imageUrl`, `technologies`, plus the optional `modalContent` (`{ title, text[] }`), `videoUrl`, `projectUrl`, `repoUrl`, `badge`, and `group`.
   - Omit `repoUrl` for private repos (client or business projects). The card then shows a small "Código privado" note instead of a link that would 404. Without `projectUrl` no demo button is shown. Never render disabled "not available" buttons.
   - `modalContent.text` entries are rendered with `dangerouslySetInnerHTML`, so inline HTML (`<strong>`, etc.) works.
   - `gallery` (`[{ src, caption }]`) renders as a carousel in the modal. Screenshots of client or internal systems must have personal data and client names blurred before they are added.
+  - `group: true` makes one card stand for several projects (the "EdTech" university card). Its button reads "Ver cada proyecto" (the Hero already has a "Ver proyectos" button), it shows no "Código privado" note, and each project's demo and repo links go inline in its `modalContent.text` entry.
   - `videoUrl` must be a YouTube **embed** URL (`/embed/...`). When it is present, the modal shows the video and its title becomes "Video Demo: …".
 - **Experience, About, Hero**: content lives directly in each component's JSX.
 
